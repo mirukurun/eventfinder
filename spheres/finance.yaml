@@ -1,0 +1,33 @@
+id: finance
+label: "💶 Fintech & finance"
+description: "Fintech, banking, payments, investing, web3"
+search:
+  meetup: ["fintech", "investing", "blockchain"]
+  eventbrite: ["fintech", "investing"]
+  allevents: ["business"]
+  confs_tech: []
+  web_search: ["fintech meetup"]
+groups:
+  core:
+    weight: 3.5
+    keywords:
+      - fintech
+      - "open banking"
+      - payments
+      - insurtech
+      - regtech
+      - "personal finance"
+      - investing
+      - "angel investing"
+      - "venture capital"
+      - "private equity"
+      - "asset management"
+      - "wealth management"
+      - "financial literacy"
+      - blockchain
+      - web3
+      - crypto
+      - defi
+      - "digital assets"
+      - "finanzen"
+      - "finance durable"

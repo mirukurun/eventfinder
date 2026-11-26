@@ -1,0 +1,88 @@
+id: ai
+label: "🤖 AI & machine learning"
+description: "Applied AI, generative AI, LLMs, agents, AI engineering & MLOps meetups"
+search:
+  meetup: ["AI", "generative AI", "LLM", "AI agents", "machine learning"]
+  eventbrite: ["artificial-intelligence", "machine-learning", "ai"]
+  allevents: ["technology"]
+  confs_tech: ["data"]
+  web_search: ["AI meetup", "generative AI event"]
+groups:
+  applied:
+    weight: 3.5
+    keywords:
+      - "artificial intelligence"
+      - "generative ai"
+      - "gen ai"
+      - genai
+      - "ai agents"
+      - "ai agent"
+      - "ai meetup"
+      - "ai in business"
+      - "applied ai"
+      - "ai strategy"
+      - "ai product"
+      - "ai ethics"
+      - "responsible ai"
+      - "ai act"
+      - "state of ai"
+      - "ai tools"
+      - chatgpt
+      - "large language model"
+      - "large language models"
+      - llm
+      - llms
+      - chatbot
+      - "machine learning"
+      - "deep learning"
+      - "computer vision"
+      - nlp
+      - "natural language processing"
+      - "künstliche intelligenz"
+      - "ki-meetup"
+      - "intelligence artificielle"
+      - "inteligencia artificial"
+      - "intelligenza artificiale"
+      - "kunstmatige intelligentie"
+      - "artificiell intelligens"
+      - "sztuczna inteligencja"
+      - tekoäly
+  engineering:
+    weight: 4.0
+    keywords:
+      - "ai engineering"
+      - "ai engineer"
+      - agentic
+      - "agentic ai"
+      - "multi-agent"
+      - "coding agents"
+      - "ai coding"
+      - "claude code"
+      - mcp
+      - "model context protocol"
+      - rag
+      - "retrieval augmented"
+      - "retrieval-augmented"
+      - "vector database"
+      - embeddings
+      - evals
+      - "llm evaluation"
+      - "fine-tuning"
+      - "prompt engineering"
+      - "context engineering"
+      - "ai in production"
+      - "agents in production"
+      - mlops
+      - llmops
+      - "ai builders"
+      - "ai tinkerers"
+      - "build with ai"
+      - "building with ai"
+      - "ai-native"
+      - "ai native"
+      - langchain
+      - langgraph
+      - "hugging face"
+      - pytorch
+      - openai
+      - anthropic

@@ -1,0 +1,220 @@
+# Sweden - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: SE
+name: Sweden
+currency: SEK
+timezone: Europe/Stockholm
+languages:
+- sv
+eventbrite: sweden
+cities:
+- name: Stockholm
+  lat: 59.3293
+  lon: 18.0686
+  aliases:
+  - Solna
+  - Sundbyberg
+  - Nacka
+  foundercal: stockholm
+  sources:
+  - collector: luma
+    calendar: AIEngineeringInStockholm
+    boost: 3.0
+    spheres:
+    - ai
+    name: AI Engineering in Stockholm
+  - collector: luma
+    calendar: StockholmMLOps
+    boost: 2.5
+    spheres:
+    - ai
+    - data
+    name: Stockholm MLOps
+  - collector: luma
+    calendar: StockholmTech
+    boost: 0.5
+    spheres:
+    - tech
+    - startup
+    name: Stockholm Tech
+  - collector: luma
+    calendar: nordictechweek
+    boost: 0.5
+    spheres:
+    - tech
+    - startup
+    name: Nordic Tech Week
+  - collector: luma
+    calendar: foundersclub
+    boost: 0.5
+    spheres:
+    - startup
+    name: Founders Club
+  - collector: luma
+    calendar: notionstockholmgroup
+    boost: 1.5
+    spheres:
+    - ai
+    - design
+    - tech
+    name: Notion Stockholm
+  - collector: luma
+    calendar: epicenterglobal
+    boost: 1.5
+    spheres:
+    - startup
+    - business
+    - marketing
+    name: Epicenter
+    filter_city: true
+  - collector: luma
+    calendar: foundhers
+    boost: 0.5
+    spheres:
+    - startup
+    - business
+    name: FoundHers
+  - collector: luma
+    calendar: https://luma.com/calendar/cal-ceoP1J54FCXmQQH
+    boost: 3.0
+    spheres:
+    - marketing
+    name: Marketing Breakfast Stockholm
+    topic: marketing
+  - collector: luma
+    calendar: stockholmdesign
+    boost: 1.0
+    spheres:
+    - design
+    name: Stockholm Design & UX
+    topic: design
+  - collector: luma
+    calendar: growthminds
+    boost: 1.0
+    spheres:
+    - marketing
+    name: Growth Minds
+    topic: marketing
+  - collector: meetup
+    group: ai-club-nordics
+    boost: 2.5
+    spheres:
+    - ai
+  - collector: meetup
+    group: stockholm-mlops-community
+    boost: 2.5
+    spheres:
+    - ai
+    - data
+  - collector: meetup
+    group: stockholm-ai-safety
+    boost: 1.5
+    spheres:
+    - ai
+  - collector: meetup
+    group: kth-software-research-meetup
+    boost: 2.0
+    spheres:
+    - tech
+    - ai
+  - collector: meetup
+    group: clickhouse-stockholm-user-group
+    boost: 1.5
+    spheres:
+    - data
+  - collector: meetup
+    group: owasp-stockholm
+    boost: 1.0
+    spheres:
+    - tech
+  - collector: meetup
+    group: swenug-stockholm
+    boost: 1.0
+    spheres:
+    - tech
+  - collector: meetup
+    group: kong-stockholm
+    boost: 0.5
+    spheres:
+    - tech
+  - collector: meetup
+    group: stockholm-startups-network
+    boost: 1.5
+    spheres:
+    - startup
+  - collector: meetup
+    group: stockholm-startup-founder-101
+    boost: 1.5
+    spheres:
+    - startup
+  - collector: meetup
+    group: Lets-do-business-Stockholm
+    boost: 1.5
+    spheres:
+    - business
+  - collector: meetup
+    group: arts-dynamics-meetups
+    boost: 1.0
+    spheres:
+    - business
+    - culture
+  - collector: meetup
+    group: international-professionals-jobs-in-sweden
+    boost: 0.5
+    spheres:
+    - careers
+    - business
+  - collector: meetup
+    group: stockholm-storytelling-meetup-group
+    boost: 1.0
+    spheres:
+    - marketing
+    topic: marketing
+  - collector: meetup
+    group: uxdx-stockholm
+    boost: 2.0
+    spheres:
+    - design
+  - collector: meetup
+    group: ProductTank-Stockholm
+    boost: 2.0
+    spheres:
+    - design
+  - collector: meetup
+    group: stockholm-ux-writing-and-content-design
+    boost: 2.0
+    spheres:
+    - design
+  - collector: linked_pages
+    name: Stockholms Handelskammare
+    url: https://stockholmshandelskammare.se/event/
+    link_regex: https://stockholmshandelskammare\.se/event/[\w\-]+/
+    boost: 0.5
+    spheres:
+    - business
+  - collector: jsonld_pages
+    name: Nalen
+    url: https://www.nalen.com/
+    spheres:
+    - culture
+- name: Gothenburg
+  lat: 57.7089
+  lon: 11.9746
+  aliases:
+  - Göteborg
+  local_name: Göteborg
+  meetup: se--Göteborg
+- name: Malmö
+  lat: 55.605
+  lon: 13.0038
+  aliases:
+  - Malmo
+- name: Uppsala
+  lat: 59.8586
+  lon: 17.6389
+- name: Lund
+  lat: 55.7047
+  lon: 13.191

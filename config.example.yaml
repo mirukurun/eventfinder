@@ -1,0 +1,93 @@
+# ── Event finder · your configuration ───────────────────────────────────────
+# Copy to config.yaml (gitignored) and edit. Everything not set here comes from
+# the shared registry: sources/platforms.yaml, sources/countries/<CC>.yaml,
+# spheres/*.yaml.  `python run.py doctor` shows what your config resolves to.
+
+# ── Where ───────────────────────────────────────────────────────────────────
+# One or more cities. A city in sources/countries/ (run `python run.py locations`)
+# needs only its name + country: coordinates, currency, time zone, languages and
+# its local sources are filled in. Any other city works too - give lat/lon.
+locations:
+  - city: Berlin
+    country: DE
+  # - city: Lisbon
+  #   country: PT
+  # - city: Ghent            # not in the registry? give what you know:
+  #   country: BE
+  #   lat: 51.0543
+  #   lon: 3.7174
+  #   aliases: [Gent]        # other spellings, for matching venues
+
+# ── What ────────────────────────────────────────────────────────────────────
+interests:
+  # Pick spheres (python run.py spheres): ai, tech, data, design, marketing,
+  # startup, business, finance, sustainability, science, culture, careers.
+  # They decide which platform categories/keywords are searched AND how events
+  # are scored. Order = order of the digest's sections.
+  spheres: [ai, startup, design]
+  # Your own keyword groups, on top of (or instead of) the spheres - same format
+  # as profile/example_interests.yaml. Keep it gitignored if it's personal.
+  # profile: profile/my_interests.yaml
+  common: true            # spheres/_common.yaml: generic penalties (kids, yoga, pub crawls, ...)
+  min_score: 3.5          # with the default weights: one strong keyword, or two medium ones
+
+# ── Filters ─────────────────────────────────────────────────────────────────
+filters:
+  horizon_days: 90        # how far ahead to look (the first run shows all of it)
+  currency: EUR           # your currency; prices from sources are converted
+  max_price: 30           # in `currency`. 0 = only free events
+  allow_unknown_price: true
+  exclude_online: true    # only things you can attend in person
+  languages: []           # [] = English + the local languages of your locations
+  verify_registration: true   # open each event page: description, price, open/closed
+  keep_waitlist: false
+
+# ── First run vs. later runs ────────────────────────────────────────────────
+# The first run for a location (and the first run after you add a city) sends a
+# full overview of the horizon. After that, each run sends only events it has
+# not delivered before - and nothing at all when there's nothing new.
+first_look:
+  top: 20                 # "Top picks" block
+  max_events: 150         # cap for the overview message (all of them land in output/)
+updates:
+  max_per_topic: 8
+  max_events: 60
+  send_empty: false       # true: send "nothing new today"
+
+# ── Sources ─────────────────────────────────────────────────────────────────
+sources:
+  # Switch off a collector (luma, meetup, eventbrite, allevents, foundercal,
+  # bevy, confs_tech, web_search, ...) or a single source by its name / url.
+  disable: []
+  # Your own sources - any collector. `python run.py probe <url>` tells you
+  # which one fits a page. `location:` is needed only with several cities.
+  add: []
+    # - { collector: luma, calendar: some-community, boost: 2.0 }
+    # - { collector: meetup, group: berlin-product-people, boost: 2.0 }
+    # - { collector: eventbrite, url: "https://www.eventbrite.com/o/organizer-123", boost: 1.0 }
+    # - { collector: ics, name: "University", url: "https://.../events.ics", free: true }
+    # - { collector: jsonld_pages, name: "Venue", url: "https://venue.example/program" }
+    # - { collector: wp_events, name: "Coworking", url: "https://coworking.example" }
+    # - { collector: linked_pages, name: "Org", url: "https://org.example/events/", link_regex: 'https://org\.example/events/[\w\-]+' }
+    # - { collector: event_urls, url: "https://luma.com/abc123" }   # one hand-picked event
+  # Per-collector options, overriding sources/platforms.yaml
+  options: {}
+    # meetup: { window_days: 14, search: ["product ops"] }
+    # web_search: { max_queries: 40 }
+
+# Companies whose own events interest you (talks at their office, ...).
+# Matching is case-sensitive. Events naming one get 🏢 and `company_boost`.
+companies: []
+company_boost: 1.5
+
+# ── Delivery ────────────────────────────────────────────────────────────────
+# The finder writes files; sending them somewhere (Telegram, e-mail, Slack, ...)
+# is a local plugin you add in plugins/ - see docs/telegram-bot.md. Plugin
+# options go here under their name; `<name>: { enabled: false }` turns one off.
+delivery:
+  files:
+    enabled: true         # output/latest.md, upcoming.md, events.ics, events.json
+    dir: output
+
+fetch_workers: 6
+details_cache_hours: 72

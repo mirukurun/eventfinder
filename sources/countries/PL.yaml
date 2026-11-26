@@ -1,0 +1,49 @@
+# Poland - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: PL
+name: Poland
+currency: PLN
+timezone: Europe/Warsaw
+languages:
+- pl
+eventbrite: poland
+cities:
+- name: Warsaw
+  lat: 52.2297
+  lon: 21.0122
+  aliases:
+  - Warszawa
+  local_name: Warszawa
+  foundercal: warsaw
+- name: Kraków
+  lat: 50.0647
+  lon: 19.945
+  aliases:
+  - Krakow
+  - Cracow
+- name: Wrocław
+  lat: 51.1079
+  lon: 17.0385
+  aliases:
+  - Wroclaw
+- name: Gdańsk
+  lat: 54.352
+  lon: 18.6466
+  aliases:
+  - Gdansk
+  - Gdynia
+  - Sopot
+  - Tricity
+- name: Poznań
+  lat: 52.4064
+  lon: 16.9252
+  aliases:
+  - Poznan
+- name: Łódź
+  lat: 51.7592
+  lon: 19.456
+  aliases:
+  - Lodz

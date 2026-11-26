@@ -1,0 +1,24 @@
+# Greece - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: GR
+name: Greece
+currency: EUR
+timezone: Europe/Athens
+languages:
+- el
+eventbrite: greece
+cities:
+- name: Athens
+  lat: 37.9838
+  lon: 23.7275
+  aliases:
+  - Athina
+  - Αθήνα
+- name: Thessaloniki
+  lat: 40.6401
+  lon: 22.9444
+  aliases:
+  - Θεσσαλονίκη

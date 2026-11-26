@@ -1,0 +1,35 @@
+id: careers
+label: "🎯 Careers & learning"
+description: "Career fairs, job meetups, portfolio reviews, mentoring, workshops"
+search:
+  meetup: ["career", "job seekers", "mentoring"]
+  eventbrite: ["career-fair--events", "career"]
+  allevents: ["workshops"]
+  confs_tech: []
+  web_search: ["career fair", "job fair"]
+groups:
+  core:
+    weight: 3.0
+    keywords:
+      - "career fair"
+      - "job fair"
+      - "career day"
+      - "career event"
+      - recruiting
+      - "hiring event"
+      - "portfolio review"
+      - "cv review"
+      - "resume review"
+      - mentoring
+      - mentorship
+      - "career change"
+      - "career development"
+      - upskilling
+      - bootcamp
+      - "women in tech"
+      - jobmesse
+      - karrieremesse
+      - "salon de l'emploi"
+      - "forum emploi"
+      - "feria de empleo"
+      - arbetsmarknadsdag

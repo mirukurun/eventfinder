@@ -1,0 +1,24 @@
+# Cyprus - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: CY
+name: Cyprus
+currency: EUR
+timezone: Asia/Nicosia
+languages:
+- el
+- en
+eventbrite: cyprus
+cities:
+- name: Limassol
+  lat: 34.7071
+  lon: 33.0226
+  aliases:
+  - Lemesos
+- name: Nicosia
+  lat: 35.1856
+  lon: 33.3823
+  aliases:
+  - Lefkosia

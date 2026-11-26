@@ -1,0 +1,64 @@
+id: tech
+label: "💻 Software & engineering"
+description: "Developer meetups, web/mobile/cloud, open source, devops, security"
+search:
+  meetup: ["software development", "web development", "cloud", "DevOps", "JavaScript", "Python"]
+  eventbrite: ["technology--events", "science-and-technology--events"]
+  allevents: ["technology"]
+  confs_tech: ["general", "javascript", "python", "devops", "security", "opensource", "sre", "testing", "api"]
+  web_search: ["developer meetup", "tech meetup"]
+groups:
+  core:
+    weight: 3.5
+    keywords:
+      - "software engineering"
+      - "software development"
+      - "web development"
+      - "frontend"
+      - "front-end"
+      - "backend"
+      - "full stack"
+      - "mobile development"
+      - "cloud native"
+      - kubernetes
+      - devops
+      - "platform engineering"
+      - sre
+      - "site reliability"
+      - "open source"
+      - "open-source"
+      - cybersecurity
+      - "security meetup"
+      - owasp
+      - javascript
+      - typescript
+      - react
+      - python
+      - rust
+      - golang
+      - java
+      - kotlin
+      - ".net"
+      - "developer meetup"
+      - "tech talk"
+      - "tech talks"
+      - "dev meetup"
+      - gdg
+      - "google developer"
+      - aws
+      - azure
+      - hackathon
+      - softwareentwicklung
+      - entwickler
+      - développeurs
+      - desarrolladores
+      - utvecklare
+  adjacent:
+    weight: 1.5
+    keywords:
+      - developer
+      - developers
+      - engineering
+      - api
+      - cloud
+      - tech

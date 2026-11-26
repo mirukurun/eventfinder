@@ -1,0 +1,28 @@
+# Portugal - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: PT
+name: Portugal
+currency: EUR
+timezone: Europe/Lisbon
+languages:
+- pt
+eventbrite: portugal
+cities:
+- name: Lisbon
+  lat: 38.7223
+  lon: -9.1393
+  aliases:
+  - Lisboa
+  local_name: Lisboa
+  foundercal: lisbon
+- name: Porto
+  lat: 41.1579
+  lon: -8.6291
+  aliases:
+  - Oporto
+- name: Braga
+  lat: 41.5454
+  lon: -8.4265

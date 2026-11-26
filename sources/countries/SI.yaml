@@ -1,0 +1,16 @@
+# Slovenia - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: SI
+name: Slovenia
+currency: EUR
+timezone: Europe/Ljubljana
+languages:
+- sl
+eventbrite: slovenia
+cities:
+- name: Ljubljana
+  lat: 46.0569
+  lon: 14.5058

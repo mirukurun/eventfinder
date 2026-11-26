@@ -1,0 +1,63 @@
+id: startup
+label: "🚀 Startups & founders"
+description: "Founder meetups, pitch nights, VC, accelerators, demo days"
+search:
+  meetup: ["startup", "entrepreneurship", "founders"]
+  eventbrite: ["startup--events", "startups"]
+  allevents: ["business", "meetups"]
+  confs_tech: []
+  web_search: ["startup event", "founder meetup"]
+groups:
+  core:
+    weight: 2.5
+    keywords:
+      - startup
+      - startups
+      - "start-up"
+      - "startup grind"
+      - founder
+      - founders
+      - "co-founder"
+      - cofounder
+      - "female founder"
+      - "female founders"
+      - "early-stage"
+      - "pre-seed"
+      - "seed round"
+      - "demo day"
+      - pitch
+      - "pitch night"
+      - "pitch competition"
+      - entrepreneurship
+      - accelerator
+      - incubator
+      - "venture capital"
+      - vc
+      - "angel investor"
+      - "angel investing"
+      - "product idea"
+      - "build in public"
+      - "indie hacker"
+      - "fundraising"
+      - gründer
+      - gründerin
+      - "start-up-szene"
+      - entrepreneuriat
+      - emprendedores
+      - emprendimiento
+      - "imprenditoria"
+      - entreprenör
+      - entreprenörskap
+      - iværksætter
+      - gründerszene
+      - przedsiębiorczość
+  networking:
+    weight: 2.0
+    keywords:
+      - "founder dinner"
+      - "founders dinner"
+      - "founder meetup"
+      - "founders meetup"
+      - "startup mingle"
+      - "startup drinks"
+      - "investor meetup"

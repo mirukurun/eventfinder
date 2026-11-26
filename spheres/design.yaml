@@ -1,0 +1,58 @@
+id: design
+label: "🎨 Design & product"
+description: "UX/UI, product design, design systems, research, product management"
+search:
+  meetup: ["UX", "product design", "product management", "design systems"]
+  eventbrite: ["ux-design", "product-management", "design--events"]
+  allevents: ["workshops"]
+  confs_tech: ["ux", "product", "accessibility"]
+  web_search: ["UX meetup", "product design event"]
+groups:
+  core:
+    weight: 3.5
+    keywords:
+      - "ux/ui"
+      - "ux design"
+      - "ui design"
+      - "user experience"
+      - "ux research"
+      - "user research"
+      - "product design"
+      - "design system"
+      - "design systems"
+      - figma
+      - "friends of figma"
+      - prototyping
+      - usability
+      - "service design"
+      - "interaction design"
+      - "design ops"
+      - designops
+      - "design thinking"
+      - "ux writing"
+      - "content design"
+      - accessibility
+      - a11y
+      - "product management"
+      - "product manager"
+      - "product managers"
+      - producttank
+      - "product discovery"
+      - "product strategy"
+      - "uxdx"
+      - "ux-design"
+      - "design produit"
+      - "diseño de producto"
+  craft:
+    weight: 2.0
+    keywords:
+      - "web design"
+      - "graphic design"
+      - typography
+      - illustration
+      - "visual design"
+      - "brand design"
+      - "motion design"
+      - "creative direction"
+      - "grafikdesign"
+      - "grafisk design"

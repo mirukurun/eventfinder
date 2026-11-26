@@ -1,0 +1,17 @@
+# Hungary - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: HU
+name: Hungary
+currency: HUF
+timezone: Europe/Budapest
+languages:
+- hu
+eventbrite: hungary
+cities:
+- name: Budapest
+  lat: 47.4979
+  lon: 19.0402
+  foundercal: budapest

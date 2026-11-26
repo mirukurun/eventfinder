@@ -1,0 +1,41 @@
+# Run the finder daily on GitHub Actions - no computer needs to stay on.
+#
+# 1. Fork the repository (make the fork PRIVATE: it will hold your config).
+# 2. Copy this file to .github/workflows/eventfinder.yml in your fork.
+# 3. Commit your config.yaml (remove `config.yaml` from .gitignore in the fork),
+#    or store it as a secret (EVENTFINDER_CONFIG_YAML) - see the step below.
+# 4. Optional: a search key (BRAVE_API_KEY, ...) as a repository secret.
+#    A delivery plugin (plugins/, see docs/telegram-bot.md) must be committed in
+#    the private fork, and its secrets added here and to `env:` below.
+#
+# State (what was already sent) lives in data/ and is kept between runs with
+# the Actions cache. If the cache is evicted, the next run is a "first look" again.
+name: eventfinder
+on:
+  schedule:
+    - cron: "0 7 * * *"        # 07:00 UTC daily
+  workflow_dispatch: {}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: config from secret (if you don't commit config.yaml)
+        env: { CFG: "${{ secrets.EVENTFINDER_CONFIG_YAML }}" }
+        run: if [ -n "$CFG" ]; then printf '%s' "$CFG" > config.yaml; fi
+      - uses: actions/cache@v4
+        with:
+          path: data
+          key: eventfinder-state-${{ github.run_id }}
+          restore-keys: eventfinder-state-
+      - run: python run.py
+        env:
+          BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
+          # secrets your own delivery plugin needs, e.g.
+          # TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        with: { name: digest, path: output/ }

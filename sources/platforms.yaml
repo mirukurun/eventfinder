@@ -1,0 +1,76 @@
+# ── Platform collectors ──────────────────────────────────────────────────────
+# These run for EVERY location in your config.yaml. Search terms come from the
+# spheres you picked (spheres/*.yaml → `search:`). Override any option here in
+# your config.yaml under `sources.options.<collector>`, or switch a collector off
+# with `sources.disable: [<collector>]`.
+#
+# `items:` are sources every user gets (filtered by `spheres:` when given).
+
+luma:
+  # lu.ma discovery around each location's lat/lon (paginated public API)
+  discover: true
+  max_pages: 20             # 50 events per page
+  include_nearby: true      # discovery is radius-based; false = only the city itself
+  base_score: 0.0
+  # Global community calendars: events are kept only when they are in one of
+  # your locations (filter_city).
+  items:
+    - { name: "Claude Community", calendar: claude-community, boost: 2.0, filter_city: true, spheres: [ai] }
+    - { name: "Claude Startups", calendar: claude-startups, boost: 2.0, filter_city: true, spheres: [ai, startup] }
+    - { name: "Codex Community", calendar: codex-community, boost: 2.0, filter_city: true, spheres: [ai] }
+    - { name: "ClickHouse", calendar: clickhouse-events, boost: 1.5, filter_city: true, spheres: [data] }
+    - { name: "Founders Live", calendar: founders-live, boost: 1.0, filter_city: true, spheres: [startup] }
+
+meetup:
+  window_days: 21           # the find page is read in date windows covering the horizon
+  base_score: 0.0
+
+eventbrite:
+  pages: 2                  # listing pages per category
+  always: ["free--events"]  # read for every location, on top of the sphere categories
+
+allevents:
+  workers: 2                # allevents.in rate-limits (HTTP 429) - go gently
+  max_links: 40             # event pages opened per category page
+
+foundercal:
+  # only for cities whose registry entry has `foundercal: <slug>`
+  base_score: 1.0
+
+confs_tech:
+  scope: city               # city | country (conferences anywhere in your countries)
+
+web_search:
+  # Needs a search API key in .env - see eventfinder/collectors/web_search.py.
+  backend: auto             # brave | google | serper | searxng | auto
+  max_queries: 25           # per run; a rotating slice, so a week covers them all
+  results_per_query: 10
+  max_pages_to_open: 40
+  linkedin: true            # also search site:linkedin.com/events
+  templates:
+    - "{term} {city} {month} {year}"
+    - "{term} {city}"
+  linkedin_templates:
+    - "site:linkedin.com/events {term} {city}"
+  skip_hosts: []            # result hosts to ignore
+
+bevy:
+  # Community platforms built on Bevy: every upcoming event worldwide, kept when
+  # the chapter is in one of your cities.
+  items:
+    - { name: "Google Developer Groups", url: "https://gdg.community.dev", spheres: [tech, ai, data] }
+    - { name: "Friends of Figma", url: "https://friends.figma.com", spheres: [design] }
+    - { name: "Startup Grind", url: "https://www.startupgrind.com", spheres: [startup] }
+    - { name: "UiPath Community", url: "https://community.uipath.com", spheres: [ai, tech] }
+    - { name: "CNCF Community", url: "https://community.cncf.io", spheres: [tech] }
+
+# Collectors below read only the sources listed for them (registry or your
+# config) - nothing to set here, but options can go here too.
+linkedevents: {max_pages: 10}
+opendatasoft: {max_pages: 10}
+wp_events: {max_pages: 6}
+linked_pages: {workers: 4, max_links: 80}
+jsonld_pages: {}
+ics: {}
+event_urls:
+  boost: 4.0                # hand-picked = on-topic: always clears min_score

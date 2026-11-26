@@ -1,0 +1,23 @@
+# Czechia - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: CZ
+name: Czechia
+currency: CZK
+timezone: Europe/Prague
+languages:
+- cs
+eventbrite: czech-republic
+cities:
+- name: Prague
+  lat: 50.0755
+  lon: 14.4378
+  aliases:
+  - Praha
+  local_name: Praha
+  foundercal: prague
+- name: Brno
+  lat: 49.1951
+  lon: 16.6068

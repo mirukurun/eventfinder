@@ -1,0 +1,31 @@
+# Your own keyword profile - use it on top of the spheres (interests.profile in
+# config.yaml) or instead of them (interests.sphere_keywords: false).
+# Copy to profile/my_interests.yaml (gitignored) and edit.
+#
+# Each group: a weight added once when any of its keywords matches (each extra
+# hit in the same group adds a quarter), an optional `topic` (a sphere id: the
+# digest section), and keywords. Multi-word keywords match as phrases; single
+# words on word boundaries. Negative weights push events out.
+#
+# Tip for agents: build this from the user's CV / LinkedIn summary - their job
+# titles, tools and topics as `high` keywords, adjacent ones as `medium`.
+
+high:
+  topic: design
+  weight: 4.0
+  keywords:
+    - "design systems"
+    - "service design"
+    - figma
+
+medium:
+  weight: 1.5
+  keywords:
+    - accessibility
+    - research
+
+not_for_me:
+  weight: -4.0
+  keywords:
+    - "kids"
+    - "crypto trading"

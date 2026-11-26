@@ -1,0 +1,37 @@
+# Netherlands - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: NL
+name: Netherlands
+currency: EUR
+timezone: Europe/Amsterdam
+languages:
+- nl
+eventbrite: netherlands
+cities:
+- name: Amsterdam
+  lat: 52.3676
+  lon: 4.9041
+  foundercal: amsterdam
+- name: Rotterdam
+  lat: 51.9244
+  lon: 4.4777
+- name: Utrecht
+  lat: 52.0907
+  lon: 5.1214
+- name: The Hague
+  lat: 52.0705
+  lon: 4.3007
+  aliases:
+  - Den Haag
+  - '''s-Gravenhage'
+  local_name: Den Haag
+  eventbrite: netherlands--den-haag
+- name: Eindhoven
+  lat: 51.4416
+  lon: 5.4697
+- name: Delft
+  lat: 52.0116
+  lon: 4.3571

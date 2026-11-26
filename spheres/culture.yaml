@@ -1,0 +1,42 @@
+id: culture
+label: "🎭 Arts & culture"
+description: "Exhibitions, museums, film, literature, theatre, concerts"
+search:
+  meetup: ["art", "photography", "book club"]
+  eventbrite: ["arts--events", "film-and-media--events", "music--events"]
+  allevents: ["art", "music"]
+  confs_tech: []
+  web_search: ["exhibition opening", "free concert"]
+groups:
+  core:
+    weight: 3.0
+    keywords:
+      - exhibition
+      - vernissage
+      - "art exhibition"
+      - gallery
+      - museum
+      - "museum night"
+      - "film screening"
+      - screening
+      - "film festival"
+      - "book launch"
+      - "book club"
+      - "author talk"
+      - "poetry"
+      - theatre
+      - theater
+      - "open mic"
+      - concert
+      - "live music"
+      - jazz
+      - "classical music"
+      - photography
+      - ausstellung
+      - lesung
+      - exposition
+      - exposición
+      - mostra
+      - tentoonstelling
+      - utställning
+      - wystawa

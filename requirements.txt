@@ -1,0 +1,6 @@
+httpx>=0.27
+beautifulsoup4>=4.12
+lxml>=5.2
+python-dateutil>=2.9
+PyYAML>=6.0
+icalendar>=6.0

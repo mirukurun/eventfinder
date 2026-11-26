@@ -1,0 +1,47 @@
+# Italy - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: IT
+name: Italy
+currency: EUR
+timezone: Europe/Rome
+languages:
+- it
+eventbrite: italy
+cities:
+- name: Milan
+  lat: 45.4642
+  lon: 9.19
+  aliases:
+  - Milano
+  local_name: Milano
+  foundercal: milan
+- name: Rome
+  lat: 41.9028
+  lon: 12.4964
+  aliases:
+  - Roma
+  local_name: Roma
+- name: Turin
+  lat: 45.0703
+  lon: 7.6869
+  aliases:
+  - Torino
+  local_name: Torino
+- name: Bologna
+  lat: 44.4949
+  lon: 11.3426
+- name: Florence
+  lat: 43.7696
+  lon: 11.2558
+  aliases:
+  - Firenze
+  local_name: Firenze
+- name: Naples
+  lat: 40.8518
+  lon: 14.2681
+  aliases:
+  - Napoli
+  local_name: Napoli

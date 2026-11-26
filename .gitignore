@@ -1,0 +1,22 @@
+# ── personal: never commit ──
+.env
+config.yaml
+my_sources.yaml
+profile/*
+!profile/example_interests.yaml
+plugins/*
+!plugins/README.md
+cv/
+*.pdf
+data/
+output/
+logs/
+backup_pre_opensource/
+*.db
+
+# ── python / os ──
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store

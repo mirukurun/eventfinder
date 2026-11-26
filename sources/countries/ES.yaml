@@ -1,0 +1,43 @@
+# Spain - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: ES
+name: Spain
+currency: EUR
+timezone: Europe/Madrid
+languages:
+- es
+- ca
+- eu
+- gl
+eventbrite: spain
+cities:
+- name: Madrid
+  lat: 40.4168
+  lon: -3.7038
+  foundercal: madrid
+- name: Barcelona
+  lat: 41.3874
+  lon: 2.1686
+  foundercal: barcelona
+- name: Valencia
+  lat: 39.4699
+  lon: -0.3763
+  aliases:
+  - València
+- name: Seville
+  lat: 37.3891
+  lon: -5.9845
+  aliases:
+  - Sevilla
+  local_name: Sevilla
+- name: Málaga
+  lat: 36.7213
+  lon: -4.4214
+  aliases:
+  - Malaga
+- name: Bilbao
+  lat: 43.263
+  lon: -2.935

@@ -1,0 +1,50 @@
+# United Kingdom - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: GB
+name: United Kingdom
+currency: GBP
+timezone: Europe/London
+languages:
+- en
+eventbrite: united-kingdom
+cities:
+- name: London
+  lat: 51.5074
+  lon: -0.1278
+  aliases:
+  - Shoreditch
+  - Canary Wharf
+  - Westminster
+  foundercal: london
+- name: Manchester
+  lat: 53.4808
+  lon: -2.2426
+  aliases:
+  - Salford
+- name: Edinburgh
+  lat: 55.9533
+  lon: -3.1883
+- name: Birmingham
+  lat: 52.4862
+  lon: -1.8904
+- name: Bristol
+  lat: 51.4545
+  lon: -2.5879
+- name: Glasgow
+  lat: 55.8642
+  lon: -4.2518
+- name: Leeds
+  lat: 53.8008
+  lon: -1.5491
+- name: Cambridge
+  lat: 52.2053
+  lon: 0.1218
+- name: Oxford
+  lat: 51.752
+  lon: -1.2577
+- name: Belfast
+  lat: 54.5973
+  lon: -5.9301

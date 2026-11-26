@@ -1,0 +1,36 @@
+id: science
+label: "🔬 Science & ideas"
+description: "Public lectures, research talks, universities, science cafés, philosophy"
+search:
+  meetup: ["science", "lecture"]
+  eventbrite: ["science-and-technology--events", "lectures"]
+  allevents: ["workshops"]
+  confs_tech: []
+  web_search: ["public lecture", "science talk"]
+groups:
+  core:
+    weight: 3.0
+    keywords:
+      - "public lecture"
+      - "guest lecture"
+      - lecture
+      - "science café"
+      - "science cafe"
+      - "pint of science"
+      - "research talk"
+      - symposium
+      - colloquium
+      - neuroscience
+      - astronomy
+      - physics
+      - biology
+      - philosophy
+      - "history talk"
+      - vortrag
+      - ringvorlesung
+      - conférence
+      - "conferencia"
+      - conferenza
+      - lezing
+      - föreläsning
+      - wykład

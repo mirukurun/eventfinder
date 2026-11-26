@@ -1,0 +1,32 @@
+# Austria - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: AT
+name: Austria
+currency: EUR
+timezone: Europe/Vienna
+languages:
+- de
+eventbrite: austria
+cities:
+- name: Vienna
+  lat: 48.2082
+  lon: 16.3738
+  aliases:
+  - Wien
+  local_name: Wien
+  foundercal: vienna
+- name: Graz
+  lat: 47.0707
+  lon: 15.4395
+- name: Linz
+  lat: 48.3069
+  lon: 14.2858
+- name: Salzburg
+  lat: 47.8095
+  lon: 13.055
+- name: Innsbruck
+  lat: 47.2692
+  lon: 11.4041

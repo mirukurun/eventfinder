@@ -1,0 +1,91 @@
+id: marketing
+label: "📣 Marketing & growth"
+description: "Digital / growth / content / brand marketing, analytics, SEO, social, martech"
+search:
+  meetup: ["marketing", "digital marketing", "growth marketing", "SEO", "content marketing", "branding"]
+  eventbrite: ["marketing", "digital-marketing", "seo", "content-marketing", "social-media", "branding", "growth-marketing"]
+  allevents: ["marketing", "business"]
+  confs_tech: []
+  web_search: ["marketing meetup", "digital marketing event"]
+groups:
+  core:
+    weight: 4.0
+    keywords:
+      - "growth marketing"
+      - "digital marketing"
+      - "product marketing"
+      - "content marketing"
+      - "performance marketing"
+      - "marketing strategy"
+      - "brand strategy"
+      - "brand building"
+      - "brand identity"
+      - go-to-market
+      - "go to market"
+      - gtm
+      - measurecamp
+      - "web analytics"
+      - "marketing analytics"
+      - "google analytics"
+      - ga4
+      - seo
+      - "search engine optimization"
+      - aeo
+      - "ai search"
+      - "generative engine"
+      - ppc
+      - "paid social"
+      - "paid media"
+      - "meta ads"
+      - "google ads"
+      - "linkedin ads"
+      - "social media marketing"
+      - "social media strategy"
+      - "email marketing"
+      - "marketing automation"
+      - martech
+      - hubspot
+      - "demand generation"
+      - "demand gen"
+      - "lead generation"
+      - "b2b marketing"
+      - "customer journey"
+      - "conversion optimization"
+      - cro
+      - "content strategy"
+      - "content creation"
+      - "creator economy"
+      - "influencer marketing"
+      - copywriting
+      - "community-led"
+      - "product-led growth"
+      - "growth hacking"
+      - "customer insights"
+      - "consumer insights"
+      - "marketing breakfast"
+      - marketingfrühstück
+      - "online-marketing"
+      - "marketing digital"
+      - "marketing numérique"
+      - "marketing digitale"
+      - marknadsföring
+      - "digital marknadsföring"
+      - varumärke
+      - markedsføring
+      - "marketing internetowy"
+  generic:
+    # bare words appear in countless descriptions: alone they don't clear min_score
+    weight: 2.0
+    keywords:
+      - marketing
+      - marketer
+      - marketers
+      - brand
+      - branding
+      - positioning
+      - campaign
+      - advertising
+      - werbung
+      - publicité
+      - "social media"
+      - storytelling

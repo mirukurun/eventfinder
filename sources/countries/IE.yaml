@@ -1,0 +1,24 @@
+# Ireland - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: IE
+name: Ireland
+currency: EUR
+timezone: Europe/Dublin
+languages:
+- en
+- ga
+eventbrite: ireland
+cities:
+- name: Dublin
+  lat: 53.3498
+  lon: -6.2603
+  foundercal: dublin
+- name: Cork
+  lat: 51.8985
+  lon: -8.4756
+- name: Galway
+  lat: 53.2707
+  lon: -9.0568

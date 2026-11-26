@@ -1,0 +1,42 @@
+# Switzerland - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: CH
+name: Switzerland
+currency: CHF
+timezone: Europe/Zurich
+languages:
+- de
+- fr
+- it
+eventbrite: switzerland
+cities:
+- name: Zurich
+  lat: 47.3769
+  lon: 8.5417
+  aliases:
+  - Zürich
+  local_name: Zürich
+  foundercal: zurich
+- name: Geneva
+  lat: 46.2044
+  lon: 6.1432
+  aliases:
+  - Genève
+  - Genf
+  local_name: Genève
+- name: Basel
+  lat: 47.5596
+  lon: 7.5886
+- name: Lausanne
+  lat: 46.5197
+  lon: 6.6323
+  aliases:
+  - EPFL
+- name: Bern
+  lat: 46.948
+  lon: 7.4474
+  aliases:
+  - Berne

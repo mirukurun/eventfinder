@@ -1,0 +1,40 @@
+id: sustainability
+label: "🌱 Climate & impact"
+description: "Climate tech, sustainability, circular economy, social impact"
+search:
+  meetup: ["climate", "sustainability", "social impact"]
+  eventbrite: ["sustainability", "climate-change", "charity-and-causes--events"]
+  allevents: ["workshops"]
+  confs_tech: []
+  web_search: ["climate tech event", "sustainability meetup"]
+groups:
+  core:
+    weight: 3.5
+    keywords:
+      - "climate tech"
+      - climatetech
+      - "climate action"
+      - "climate change"
+      - sustainability
+      - sustainable
+      - "circular economy"
+      - "renewable energy"
+      - "energy transition"
+      - decarbonisation
+      - decarbonization
+      - "net zero"
+      - esg
+      - "impact investing"
+      - "social impact"
+      - "social enterprise"
+      - "tech for good"
+      - nachhaltigkeit
+      - klimaschutz
+      - "développement durable"
+      - "transition écologique"
+      - sostenibilidad
+      - sostenibilità
+      - duurzaamheid
+      - hållbarhet
+      - "climate fresk"
+      - "fresque du climat"

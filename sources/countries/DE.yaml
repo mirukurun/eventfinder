@@ -1,0 +1,68 @@
+# Germany - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: DE
+name: Germany
+currency: EUR
+timezone: Europe/Berlin
+languages:
+- de
+eventbrite: germany
+cities:
+- name: Berlin
+  lat: 52.52
+  lon: 13.405
+  foundercal: berlin
+- name: Munich
+  lat: 48.1351
+  lon: 11.582
+  aliases:
+  - München
+  - Muenchen
+  - Garching
+  local_name: München
+  meetup: de--München
+  foundercal: munich
+- name: Hamburg
+  lat: 53.5511
+  lon: 9.9937
+- name: Frankfurt
+  lat: 50.1109
+  lon: 8.6821
+  aliases:
+  - Frankfurt am Main
+- name: Cologne
+  lat: 50.9375
+  lon: 6.9603
+  aliases:
+  - Köln
+  - Koeln
+  local_name: Köln
+  meetup: de--Köln
+- name: Stuttgart
+  lat: 48.7758
+  lon: 9.1829
+- name: Düsseldorf
+  lat: 51.2277
+  lon: 6.7735
+  aliases:
+  - Duesseldorf
+  - Dusseldorf
+- name: Leipzig
+  lat: 51.3397
+  lon: 12.3731
+- name: Dresden
+  lat: 51.0504
+  lon: 13.7373
+- name: Karlsruhe
+  lat: 49.0069
+  lon: 8.4037
+- name: Nuremberg
+  lat: 49.4521
+  lon: 11.0767
+  aliases:
+  - Nürnberg
+  local_name: Nürnberg
+  meetup: de--Nürnberg

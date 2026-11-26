@@ -1,0 +1,64 @@
+# France - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: FR
+name: France
+currency: EUR
+timezone: Europe/Paris
+languages:
+- fr
+eventbrite: france
+cities:
+- name: Paris
+  lat: 48.8566
+  lon: 2.3522
+  aliases:
+  - La Défense
+  - Boulogne-Billancourt
+  - Issy-les-Moulineaux
+  - Saint-Denis
+  foundercal: paris
+  sources:
+  - collector: opendatasoft
+    name: Que faire à Paris
+    portal: https://opendata.paris.fr
+    dataset: que-faire-a-paris-
+- name: Lyon
+  lat: 45.764
+  lon: 4.8357
+  aliases:
+  - Villeurbanne
+- name: Marseille
+  lat: 43.2965
+  lon: 5.3698
+- name: Toulouse
+  lat: 43.6047
+  lon: 1.4442
+- name: Bordeaux
+  lat: 44.8378
+  lon: -0.5792
+- name: Lille
+  lat: 50.6292
+  lon: 3.0573
+- name: Nantes
+  lat: 47.2184
+  lon: -1.5536
+- name: Nice
+  lat: 43.7102
+  lon: 7.262
+  aliases:
+  - Sophia Antipolis
+- name: Montpellier
+  lat: 43.6108
+  lon: 3.8767
+- name: Strasbourg
+  lat: 48.5734
+  lon: 7.7521
+- name: Rennes
+  lat: 48.1173
+  lon: -1.6778
+- name: Grenoble
+  lat: 45.1885
+  lon: 5.7245

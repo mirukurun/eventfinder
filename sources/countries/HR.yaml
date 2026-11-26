@@ -1,0 +1,19 @@
+# Croatia - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: HR
+name: Croatia
+currency: EUR
+timezone: Europe/Zagreb
+languages:
+- hr
+eventbrite: croatia
+cities:
+- name: Zagreb
+  lat: 45.815
+  lon: 15.9819
+- name: Split
+  lat: 43.5081
+  lon: 16.4402

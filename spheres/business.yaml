@@ -1,0 +1,50 @@
+id: business
+label: "🤝 Business & networking"
+description: "Business breakfasts, networking, chambers of commerce, freelancers, leadership"
+search:
+  meetup: ["networking", "business networking", "entrepreneurs"]
+  eventbrite: ["business--events", "networking--events"]
+  allevents: ["business"]
+  confs_tech: ["leadership"]
+  web_search: ["business networking event"]
+groups:
+  core:
+    weight: 2.0
+    keywords:
+      - networking
+      - "networking event"
+      - "networking breakfast"
+      - "networking drinks"
+      - "professional networking"
+      - "business breakfast"
+      - "business lunch"
+      - "business networking"
+      - "business mixer"
+      - "business forum"
+      - "business meetup"
+      - "business development"
+      - "small business"
+      - entrepreneur
+      - entrepreneurs
+      - solopreneur
+      - freelance
+      - freelancer
+      - freelancers
+      - "chamber of commerce"
+      - "trade fair"
+      - leadership
+      - "women in business"
+      - "women in tech"
+      - netzwerken
+      - netzwerktreffen
+      - unternehmerfrühstück
+      - handelskammer
+      - ihk
+      - "chambre de commerce"
+      - "afterwork"
+      - nätverk
+      - nätverksträff
+      - affärsfrukost
+      - handelskammare
+      - netwerkborrel
+      - "networking empresarial"

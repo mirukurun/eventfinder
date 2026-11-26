@@ -1,0 +1,51 @@
+# Applied to every profile unless `interests.common: false`.
+# Weak "this is a talk/workshop" signals, and penalties for things that are
+# almost never what anyone using this tool is looking for. Override in your own
+# profile (interests.profile) if you disagree.
+id: _common
+label: "common"
+groups:
+  format:
+    weight: 0.5
+    keywords:
+      - talk
+      - "fireside chat"
+      - panel
+      - seminar
+      - workshop
+      - conference
+      - masterclass
+      - "free entry"
+  exclude:
+    weight: -5.0
+    keywords:
+      - "for children"
+      - "children only"
+      - toddler
+      - toddlers
+      - "kids workshop"
+      - "family day"
+      - "speed dating"
+      - "singles party"
+      - "wine tasting"
+      - "whisky tasting"
+      - "beer tasting"
+      - "sound bath"
+      - "sound healing"
+      - "bachelor party"
+      - "pub crawl"
+      - "run club"
+      - "running club"
+      - marathon
+      - "5k run"
+      - "yoga class"
+      - "sunrise yoga"
+      - breathwork
+      - "board games"
+      - "game night"
+      - "games night"
+      - "paint & sip"
+      - "sip & paint"
+      - "members only"
+      - "only for members"
+      - "sold out"

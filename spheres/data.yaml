@@ -1,0 +1,41 @@
+id: data
+label: "📊 Data & analytics"
+description: "Data science, analytics, data engineering, BI"
+search:
+  meetup: ["data science", "data engineering", "analytics"]
+  eventbrite: ["data-science", "data-analytics"]
+  allevents: ["technology"]
+  confs_tech: ["data"]
+  web_search: ["data science meetup"]
+groups:
+  core:
+    weight: 3.5
+    keywords:
+      - "data science"
+      - "data scientist"
+      - "data engineering"
+      - "data engineer"
+      - "data analytics"
+      - "data analysis"
+      - "analytics engineering"
+      - "business intelligence"
+      - dbt
+      - "data platform"
+      - "data mesh"
+      - "modern data stack"
+      - pydata
+      - "power bi"
+      - tableau
+      - looker
+      - snowflake
+      - databricks
+      - clickhouse
+      - "big data"
+      - statistics
+  adjacent:
+    weight: 1.5
+    keywords:
+      - data
+      - analytics
+      - dashboard
+      - sql

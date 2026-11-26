@@ -1,0 +1,21 @@
+# Bulgaria - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: BG
+name: Bulgaria
+currency: EUR
+timezone: Europe/Sofia
+languages:
+- bg
+eventbrite: bulgaria
+cities:
+- name: Sofia
+  lat: 42.6977
+  lon: 23.3219
+  aliases:
+  - София
+- name: Plovdiv
+  lat: 42.1354
+  lon: 24.7453

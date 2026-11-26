@@ -1,0 +1,25 @@
+# Ukraine - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: UA
+name: Ukraine
+currency: UAH
+timezone: Europe/Kyiv
+languages:
+- uk
+eventbrite: ukraine
+cities:
+- name: Kyiv
+  lat: 50.4501
+  lon: 30.5234
+  aliases:
+  - Kiev
+  - Київ
+  foundercal: kyiv
+- name: Lviv
+  lat: 49.8397
+  lon: 24.0297
+  aliases:
+  - Львів

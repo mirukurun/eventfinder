@@ -1,0 +1,45 @@
+# Finland - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: FI
+name: Finland
+currency: EUR
+timezone: Europe/Helsinki
+languages:
+- fi
+- sv
+eventbrite: finland
+cities:
+- name: Helsinki
+  lat: 60.1699
+  lon: 24.9384
+  aliases:
+  - Helsingfors
+  foundercal: helsinki
+  sources:
+  - collector: linkedevents
+    name: Helsinki city events
+    api: https://api.hel.fi/linkedevents/v1
+    web: https://tapahtumat.hel.fi/en/events
+    max_pages: 10
+- name: Espoo
+  lat: 60.2055
+  lon: 24.6559
+  aliases:
+  - Esbo
+  - Otaniemi
+- name: Tampere
+  lat: 61.4978
+  lon: 23.761
+  aliases:
+  - Tammerfors
+- name: Turku
+  lat: 60.4518
+  lon: 22.2666
+  aliases:
+  - Åbo
+- name: Oulu
+  lat: 65.0121
+  lon: 25.4651

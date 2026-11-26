@@ -1,0 +1,22 @@
+# Luxembourg - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: LU
+name: Luxembourg
+currency: EUR
+timezone: Europe/Luxembourg
+languages:
+- fr
+- de
+- lb
+eventbrite: luxembourg
+cities:
+- name: Luxembourg
+  lat: 49.6116
+  lon: 6.1319
+  aliases:
+  - Luxemburg
+  - Esch-sur-Alzette
+  - Kirchberg

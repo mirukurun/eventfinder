@@ -1,0 +1,46 @@
+# Belgium - shared registry entry. Fix or extend it and open a pull request
+# (see CONTRIBUTING.md). Cities: lat/lon drive lu.ma discovery; platform slugs
+# (meetup, eventbrite, allevents, foundercal) are derived from the name unless set.
+# Local sources go under a city's `sources:` (or top-level `sources:` for the
+# whole country, optionally limited with `cities: [...]`).
+code: BE
+name: Belgium
+currency: EUR
+timezone: Europe/Brussels
+languages:
+- nl
+- fr
+eventbrite: belgium
+cities:
+- name: Brussels
+  lat: 50.8503
+  lon: 4.3517
+  aliases:
+  - Bruxelles
+  - Brussel
+  foundercal: brussels
+- name: Antwerp
+  lat: 51.2194
+  lon: 4.4025
+  aliases:
+  - Antwerpen
+  - Anvers
+  local_name: Antwerpen
+- name: Ghent
+  lat: 51.0543
+  lon: 3.7174
+  aliases:
+  - Gent
+  - Gand
+  local_name: Gent
+- name: Leuven
+  lat: 50.8798
+  lon: 4.7005
+  aliases:
+  - Louvain
+- name: Liège
+  lat: 50.6326
+  lon: 5.5797
+  aliases:
+  - Liege
+  - Luik
