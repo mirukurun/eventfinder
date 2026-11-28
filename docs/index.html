@@ -54,7 +54,8 @@ em{font-style:italic}
 
 /* ── hero ────────────────────────────────────────────────────────────── */
 .hero{position:relative;height:100vh;min-height:840px;overflow:hidden}   /* below this the cards would have to cover the text */
-.hero h1{position:absolute;right:40px;left:calc(var(--bh) * .56);top:112px;text-align:right;font-size:clamp(44px,5vw,80px);z-index:6}
+.hero-head{position:absolute;right:40px;left:calc(var(--bh) * .56);top:112px;z-index:6;display:flex;flex-direction:column;align-items:flex-end;text-align:right}
+.hero h1{font-size:clamp(44px,5vw,80px)}
 .hero h1 em{color:var(--blue)}
 .arc{position:absolute;inset:0;z-index:3;pointer-events:none}
 .card{position:absolute;left:0;top:0;width:180px;height:236px;will-change:transform;transform-origin:50% 0;border-radius:14px;box-shadow:0 18px 34px rgba(36,28,24,.2);padding:14px 16px 13px;display:flex;flex-direction:column}
@@ -69,14 +70,13 @@ em{font-style:italic}
 .card .perf{position:relative;margin:auto -16px 10px;border-top:2px dashed currentColor;opacity:.35}
 .card .perf::before,.card .perf::after{content:"";position:absolute;top:-8px;width:14px;height:14px;border-radius:50%;background:var(--bg)}
 .card .perf::before{left:-7px}.card .perf::after{right:-7px}
-.card .stub{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
-.card .st{border-radius:99px;padding:3px 8px;font-size:10px;letter-spacing:.06em;border:1.5px solid currentColor}
+.card .stub{display:flex;justify-content:space-between;align-items:center;gap:5px;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.card .st{flex-shrink:0;border-radius:99px;padding:3px 7px;font-size:10px;letter-spacing:.03em;border:1.5px solid currentColor}
 .card .st.open::before{content:"● "}
 .c-navy{background:var(--night);color:#fff}
 .c-blue{background:var(--blue);color:#fff}
 .c-light{background:#fff;color:var(--ink)}
 .c-lt{background:var(--blue-lt);color:var(--ink)}
-@keyframes spin{to{transform:rotate(-360deg)}}
 
 .hero{--bh:calc(max(100vh, 840px) * .92)}
 .bust{position:absolute;left:-4%;bottom:0;height:var(--bh);aspect-ratio:1000/941;z-index:5;will-change:transform}
@@ -97,13 +97,9 @@ em{font-style:italic}
 @keyframes refl{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 @keyframes sweep{0%,72%{left:-70%}100%{left:140%}}
 
-.badge{position:absolute;right:40px;bottom:76px;width:132px;height:132px;z-index:7;color:var(--ink);background:var(--bg);border-radius:50%;box-shadow:0 10px 24px rgba(36,28,24,.18)}
-.badge svg.ringtxt{width:100%;height:100%;animation:spin 22s linear infinite reverse}
-.badge .mark{position:absolute;inset:0;display:grid;place-items:center}
-.badge .mark svg{width:34px;height:34px;color:var(--ink)}
-.hero-copy{position:absolute;right:196px;bottom:44px;z-index:6;width:340px}      /* badge sits to its right */
-.hero-copy p{color:var(--mid);font-size:17px;margin-bottom:22px}
-.hero-copy .row{display:flex;align-items:center;gap:22px}
+.hero-copy{margin-top:22px;width:min(460px,100%)}
+.hero-copy p{color:var(--mid);font-size:18px;line-height:1.5;margin-bottom:22px;text-wrap:balance}
+.hero-copy .row{display:flex;align-items:center;justify-content:flex-end;gap:22px}
 .text-link{display:inline-flex;align-items:center;gap:7px;font-size:15px;font-weight:600;text-decoration:none;color:var(--ink);padding-bottom:2px;border-bottom:1.5px solid currentColor}
 .text-link:hover{color:var(--btn)}
 .text-link svg{width:14px;height:14px}
@@ -213,20 +209,19 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 16px 40px;c
 footer a{color:var(--mid)}
 
 /* ── responsive ──────────────────────────────────────────────────────── */
-/* narrow desktops: no room beside the bust for both. The text block wins,
-   and the bust steps back a little so the text stays on the paper */
+/* narrow desktops: the bust steps back a little so the text stays on the paper */
 @media (min-width:1001px) and (max-width:1279px){
   .hero{--bh:calc(max(100vh, 840px) * .86)}
   .bust{left:-8%}
-  .hero-copy{right:32px;width:300px}
-  .badge{display:none}
+  .hero-head{right:32px}
+  .hero-copy{width:min(380px,100%)}
 }
 @media (max-width:1000px){
   .links{display:none}
   .hero{--bh:62%}
-  .hero h1{left:24px;right:24px;top:100px;text-align:left;font-size:clamp(44px,9vw,72px)}
+  .hero-head{left:24px;right:24px;top:100px;align-items:flex-start;text-align:left}
+  .hero h1{font-size:clamp(44px,9vw,72px)}
   .bust{left:-10%}
-  .badge{top:auto;bottom:24px;left:auto;right:24px}
   .hero-copy{display:none}
   .agent .grid,.setup .grid{grid-template-columns:1fr}
 }
@@ -245,7 +240,8 @@ footer a{color:var(--mid)}
   .nav .wrap{height:64px}
   .nav .pill{padding:9px 15px;font-size:14px}
   .hero{min-height:680px;height:100svh}
-  .hero h1{left:16px;right:16px;top:88px;font-size:46px}
+  .hero-head{left:16px;right:16px;top:88px}
+  .hero h1{font-size:46px}
   .card{width:140px;height:186px;padding:11px 12px 10px}
   .card .day{font-size:34px}.card .mon{font-size:12px}.card .tm{font-size:9px}
   .card .t{font-size:17px;margin-top:8px}
@@ -253,8 +249,6 @@ footer a{color:var(--mid)}
   .card .stub{font-size:9px;letter-spacing:.02em;gap:4px}.card .st{font-size:8.5px;padding:2px 5px;letter-spacing:.02em}
   .hero{--bh:54%}
   .bust{left:-24%}
-  .badge{width:92px;height:92px;right:12px;bottom:18px}
-  .badge .mark svg{width:24px;height:24px}
   .stats{height:360vh}
   .cube-scene{--s:250px}
   .face{padding:20px 20px 18px}
@@ -294,7 +288,14 @@ footer a{color:var(--mid)}
 <main>
 <!-- ── hero ────────────────────────────────────────────────────────────── -->
 <section class="hero">
+  <div class="hero-head">
   <h1>Every event worth going to, <em>three months ahead.</em></h1>
+  <div class="hero-copy">
+    <p>Stop checking a dozen event sites. eventfinder reads them for you and sends only what fits your interests and still has seats.</p>
+    <div class="row"><a class="pill" href="#agent">Set it up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="text-link" href="https://github.com/mirukurun/eventfinder">View on GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 11 11 5M6 5h5v5"/></svg></a></div>
+  </div>
+  </div>
+
 
   <div class="arc" id="arc" aria-hidden="true"></div>
 
@@ -303,15 +304,7 @@ footer a{color:var(--mid)}
     <div class="lens l1"><div class="rw"><div class="refl"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
     <div class="lens l2"><div class="rw"><div class="refl"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
   </div>
-  <div class="badge" aria-hidden="true">
-    <svg class="ringtxt" viewBox="0 0 120 120"><defs><path id="circ" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text font-family="Inter" font-size="10.5" font-weight="600" letter-spacing="2.6" fill="currentColor"><textPath href="#circ">· EVENTFINDER · OPEN SOURCE · MADE FOR EUROPE </textPath></text></svg>
-    <div class="mark"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="7" width="22" height="20" rx="3"/><path d="M5 13h22M11 4v5M21 4v5"/></svg></div>
-  </div>
 
-  <div class="hero-copy">
-    <p>An open-source finder for in-person events across Europe. It reads 14 channels, keeps what matches your interests and is still open to join, and sends you one short list.</p>
-    <div class="row"><a class="pill" href="#agent">Set it up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="text-link" href="https://github.com/mirukurun/eventfinder">View on GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 11 11 5M6 5h5v5"/></svg></a></div>
-  </div>
 </section>
 
 <!-- ── stats ───────────────────────────────────────────────────────────── -->
@@ -474,10 +467,10 @@ footer a{color:var(--mid)}
     if (!cards.length) cards.push(probe);
     var cw = probe.offsetWidth, ch = probe.offsetHeight;
     var hr = hero.getBoundingClientRect();
-    var top = heroH1.getBoundingClientRect().bottom - hr.top + 32;
     var copyVisible = heroCopy && getComputedStyle(heroCopy).display !== 'none';
+    var top = (copyVisible ? heroCopy : heroH1).getBoundingClientRect().bottom - hr.top + 32;
     var limit;
-    if (copyVisible) limit = heroCopy.getBoundingClientRect().top - hr.top - 32;
+    if (copyVisible) limit = hr.height - 40;
     else { var br = bust.getBoundingClientRect(); limit = Math.max(top + ch, br.top - hr.top + br.height * .32); }
     var room = limit - top, scale = Math.max(.6, Math.min(1, room / ch));
     var base = top + Math.max(0, (room - ch * scale) / 2);
