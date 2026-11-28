@@ -1,5 +1,7 @@
 # eventfinder
 
+**Website:** [mirukurun.github.io/eventfinder](https://mirukurun.github.io/eventfinder/)
+
 Finds **in-person events across Europe that match your interests** and sends them to
 you: first a full **look 2–3 months ahead**, then **only what's new**. You pick
 the cities and the topics; the sources for each country come with it. No paid
